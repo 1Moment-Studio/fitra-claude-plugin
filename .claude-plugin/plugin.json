@@ -8,9 +8,16 @@
     "email": "hi@1m.studio",
     "url": "https://fitra.1m.studio/"
   },
-  "homepage": "https://fitra.1m.studio/en/blog/fitra-ai-tools/",
+  "homepage": "https://fitra.1m.studio/",
+  "repository": "https://github.com/1Moment-Studio/fitra-claude-plugin",
   "license": "MIT",
-  "keywords": ["nutrition", "food diary", "calories", "macros", "health"],
+  "keywords": [
+    "nutrition",
+    "food diary",
+    "calories",
+    "macros",
+    "health"
+  ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://fitra.1m.studio/en/blog/fitra-ai-tools/",
   "supportUrl": "https://fitra.1m.studio/contact.html",
