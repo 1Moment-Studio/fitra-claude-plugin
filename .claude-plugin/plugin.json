@@ -1,0 +1,25 @@
+{
+  "name": "fitra",
+  "displayName": "Fitra",
+  "version": "1.0.0",
+  "description": "Nutrition tracking as conversation. Log food, see your calories, macros and energy balance, and keep your own food diary in Fitra.",
+  "author": {
+    "name": "1Moment Studio",
+    "email": "hi@1m.studio",
+    "url": "https://fitra.1m.studio/"
+  },
+  "homepage": "https://fitra.1m.studio/en/blog/fitra-ai-tools/",
+  "license": "MIT",
+  "keywords": ["nutrition", "food diary", "calories", "macros", "health"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://fitra.1m.studio/en/blog/fitra-ai-tools/",
+  "supportUrl": "https://fitra.1m.studio/contact.html",
+  "privacyPolicyUrl": "https://fitra.1m.studio/privacy-policy.html",
+  "termsOfServiceUrl": "https://fitra.1m.studio/terms-of-service.html",
+  "mcpServers": {
+    "fitra": {
+      "type": "http",
+      "url": "https://mcp.fitra.1m.studio/mcp"
+    }
+  }
+}
